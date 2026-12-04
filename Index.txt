@@ -1,0 +1,5 @@
+Today(4/12/2026) I am learn some command of Git 
+1. Git init
+2. Git status
+3. Git add filename1 filename2
+4. Git add . 
